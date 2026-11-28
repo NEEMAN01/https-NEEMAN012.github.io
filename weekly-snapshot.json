@@ -1,32 +1,32 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-11-28T15:28:37.624Z",
+  "generatedAt": "2026-11-28T23:39:18.204Z",
   "today": {
-    "dateRu": "28 ноября 2026 г.",
-    "dateEn": "28 November 2026",
-    "dateHe": "28 בנובמבר 2026",
+    "dateRu": "29 ноября 2026 г.",
+    "dateEn": "29 November 2026",
+    "dateHe": "29 בנובמבר 2026",
     "hdateRu": "19 Кислева 5787",
     "hdateEn": "19 Kislev 5787",
     "hdateHe": "י״ט בְּכִסְלֵו תשפ״ז",
-    "sunsetIso": "2026-11-28T14:38:00.000Z",
-    "afterSunset": true
+    "sunsetIso": "2026-11-29T14:38:00.000Z",
+    "afterSunset": false
   },
   "parasha": {
-    "dateRu": "28 ноября 2026 г.",
-    "dateEn": "28 November 2026",
-    "dateHe": "28 בנובמבר 2026",
-    "hdateRu": "18 Кислева 5787",
-    "hdateEn": "18 Kislev 5787",
-    "hdateHe": "18 כסלו 5787",
-    "ru": "Vayishlach",
-    "en": "Vayishlach",
-    "he": "פרשת וישלח",
-    "torahRu": "Берешит 32:4–36:43",
-    "torahEn": "Genesis 32:4–36:43",
-    "torahHe": "בראשית 32:4–36:43",
-    "haftarahRu": "Овадия 1:1–21",
-    "haftarahEn": "Obadiah 1:1–21",
-    "haftarahHe": "עובדיה 1:1–21",
+    "dateRu": "5 декабря 2026 г.",
+    "dateEn": "5 December 2026",
+    "dateHe": "5 בדצמבר 2026",
+    "hdateRu": "25 Кислева 5787",
+    "hdateEn": "25 Kislev 5787",
+    "hdateHe": "25 כסלו 5787",
+    "ru": "Vayeshev",
+    "en": "Vayeshev",
+    "he": "פרשת וישב",
+    "torahRu": "Берешит 37:1–40:23; Бемидбар 7:1–17",
+    "torahEn": "Genesis 37:1–40:23; Numbers 7:1–17",
+    "torahHe": "בראשית 37:1–40:23; במדבר 7:1–17",
+    "haftarahRu": "Захария 2:14–4:7 | Chanukah Day 1 (on Shabbat)",
+    "haftarahEn": "Zechariah 2:14–4:7 | Chanukah Day 1 (on Shabbat)",
+    "haftarahHe": "זכריה 2:14–4:7 | Chanukah Day 1 (on Shabbat)",
     "noteRu": "Расписание чтения для Израиля. Данные обновляются автоматически по календарю Беэр-Шевы.",
     "noteEn": "Israel reading schedule. Data updates automatically using the Be'er Sheva calendar.",
     "noteHe": "סדר הקריאה בישראל. הנתונים מתעדכנים אוטומטית לפי לוח באר שבע."
@@ -217,5 +217,5 @@
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-11-28T15:28:37.719Z"
+  "snapshotUpdatedAt": "2026-11-28T23:39:18.333Z"
 }
