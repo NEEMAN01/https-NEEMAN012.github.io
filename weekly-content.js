@@ -7,7 +7,7 @@
   var CONFIG = {
     geonameId: 295530,
     timeZone: "Asia/Jerusalem",
-    cacheKey: "streamsHopeHebcalAutoV4"
+    cacheKey: "streamsHopeHebcalAutoV5"
   };
 
   var MONTHS = {
@@ -273,8 +273,7 @@
     return a === b ? a : a + " – " + b;
   }
 
-  function holidaySolarRange(startIso, endIso, lang) {
-    var eveIso = addDays(startIso, -1);
+  function holidaySolarRange(eveIso, endIso, lang) {
     var eve = formatGregorian(eveIso, lang);
     var end = formatGregorian(endIso, lang);
     if (lang === "ru") return "с вечера " + eve + " – " + end;
@@ -297,7 +296,7 @@
     });
   }
 
-  function buildHolidayGroups(items, todayIso) {
+  function buildHolidayGroups(items, todayIso, afterSunset) {
     var groups = {};
 
     items.forEach(function (item) {
@@ -315,10 +314,27 @@
       var lastEvent = events[events.length - 1];
       if (lastEvent.date < todayIso) return;
 
+      // Hebcal's first Chanukah candle is already dated on the evening it is lit.
+      // Its Hebrew date is still the preceding daytime date (24 Kislev).
+      var firstCandle = key === "chanukah" && events.find(function (event) {
+        return /:\s*1\s+candle\b/i.test(event.title);
+      });
+      var eveningIso = firstCandle ? firstCandle.date : addDays(firstEvent.date, -1);
+      var firstDayEvent = firstCandle ? events.find(function (event) {
+        return event.date === addDays(firstCandle.date, 1);
+      }) : firstEvent;
       var name = holidayName(key, firstEvent);
-      var firstFields = makeDateFields(firstEvent.date, firstEvent.hdate, firstEvent.hebrewDate);
+      var candleDate = firstCandle && parseHDate(firstCandle.hdate);
+      var firstFields = firstDayEvent
+        ? makeDateFields(firstDayEvent.date, firstDayEvent.hdate, firstDayEvent.hebrewDate)
+        : makeDateFields(addDays(eveningIso, 1), candleDate && {
+            day: 25, month: "Kislev", year: candleDate.year
+          });
       var lastFields = makeDateFields(lastEvent.date, lastEvent.hdate, lastEvent.hebrewDate);
-      var isCurrent = firstEvent.date <= todayIso && todayIso <= lastEvent.date;
+      var started = firstCandle
+        ? eveningIso < todayIso || (eveningIso === todayIso && afterSunset)
+        : firstEvent.date <= todayIso;
+      var isCurrent = started && todayIso <= lastEvent.date;
 
       result.push({
         id: key + "-" + firstEvent.date,
@@ -328,9 +344,9 @@
         he: name.he,
         start: firstEvent.date,
         end: lastEvent.date,
-        dateRu: holidaySolarRange(firstEvent.date, lastEvent.date, "ru"),
-        dateEn: holidaySolarRange(firstEvent.date, lastEvent.date, "en"),
-        dateHe: holidaySolarRange(firstEvent.date, lastEvent.date, "he"),
+        dateRu: holidaySolarRange(eveningIso, lastEvent.date, "ru"),
+        dateEn: holidaySolarRange(eveningIso, lastEvent.date, "en"),
+        dateHe: holidaySolarRange(eveningIso, lastEvent.date, "he"),
         hdateRu: rangeDate(firstFields, lastFields, "ru", "hdateRu"),
         hdateEn: rangeDate(firstFields, lastFields, "en", "hdateEn"),
         hdateHe: rangeDate(firstFields, lastFields, "he", "hdateHe"),
@@ -453,7 +469,7 @@
       generatedAt: new Date().toISOString(),
       today: today,
       parasha: findNextShabbatReading(items, todayIso),
-      holidays: buildHolidayGroups(items, todayIso)
+      holidays: buildHolidayGroups(items, todayIso, today.afterSunset)
     };
   }
 
