@@ -40,9 +40,14 @@ const PAGE_TITLES = {
     "he": "גלריית החברים שלנו — מקורות התקווה"
   },
   "documents.html": {
-    "ru": "Документы и обращения — Источники Надежды",
-    "en": "Documents & Appeals — Streams of Hope",
-    "he": "מסמכים ופניות — מקורות התקווה"
+    "ru": "Обращения и материалы — Источники Надежды",
+    "en": "Messages & Publications — Streams of Hope",
+    "he": "מסרים ופרסומים — מקורות התקווה"
+  },
+  "appreciation.html": {
+    "ru": "Слово благодарности — Источники Надежды",
+    "en": "A Word of Appreciation — Streams of Hope",
+    "he": "דברי תודה והערכה — מקורות התקווה"
   },
   "needs-of-war-03-2026.html": {
     "ru": "Нужды войны — Источники Надежды",
