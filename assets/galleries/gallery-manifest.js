@@ -1,6 +1,6 @@
 window.GALLERY_MANIFEST = {
   "version": 1,
-  "generatedAt": "2026-09-23T00:00:00Z",
+  "generatedAt": "2026-12-04T00:00:00Z",
   "categories": {
     "canteen": [
       {"path":"assets/galleries/canteen/2026-11-canteen.webp","name":"2026-11-canteen.webp","kind":"photo","added":"2026-11-15"},
@@ -25,6 +25,7 @@ window.GALLERY_MANIFEST = {
       {"path":"assets/galleries/friends/friends-gallery.jpg","name":"friends-gallery.jpg","kind":"legacy","added":""}
     ],
     "holidays": [
+      {"path":"assets/galleries/holidays/2026-12-04-hanukkah-samaritans-purse.png","name":"2026-12-04-hanukkah-samaritans-purse.png","kind":"photo","added":"2026-12-04"},
       {"path":"assets/galleries/holidays/rosh-hashanah-01.jpg","name":"rosh-hashanah-01.jpg","kind":"photo","added":""},
       {"path":"assets/galleries/holidays/rosh-hashanah-02.jpg","name":"rosh-hashanah-02.jpg","kind":"photo","added":""},
       {"path":"assets/galleries/holidays/rosh-hashanah-03.jpg","name":"rosh-hashanah-03.jpg","kind":"photo","added":""},
