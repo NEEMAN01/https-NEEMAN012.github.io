@@ -3,17 +3,17 @@
     "id": "qumran-scrolls",
     "category": "books",
     "title": {
-      "ru": "Кумранские рукописи, или Свитки Мёртвого моря",
-      "en": "Qumran Manuscripts, or the Dead Sea Scrolls",
-      "he": "כתבי היד מקומראן, או מגילות מדבר יהודה"
+      "ru": "Книги иудейских мудрецов",
+      "en": "Books of Jewish Sages",
+      "he": "ספרי חכמי ישראל"
     },
     "description": {
-      "ru": "Издание в формате PDF.",
-      "en": "PDF edition.",
-      "he": "מהדורה בפורמט PDF."
+      "ru": "Сборник древних текстов на русском языке: Книга Еноха, Книга Юбилеев, Заветы двенадцати патриархов и другие. 378 страниц.",
+      "en": "A Russian-language collection of ancient texts: the Book of Enoch, Jubilees, the Testaments of the Twelve Patriarchs and others. 378 pages.",
+      "he": "אוסף טקסטים עתיקים ברוסית: ספר חנוך, ספר היובלים, צוואות שנים עשר השבטים ועוד. 378 עמודים."
     },
     "format": "PDF",
-    "url": null
+    "url": "books-of-jewish-sages.pdf"
   },
   {
     "id": "qumran-texts",
@@ -24,12 +24,12 @@
       "he": "טקסטים מקומראן"
     },
     "description": {
-      "ru": "Электронная книга для совместимых приложений чтения.",
-      "en": "E-book for compatible reading apps.",
-      "he": "ספר דיגיטלי ליישומי קריאה תואמים."
+      "ru": "Русскоязычное издание кумранских текстов. 328 страниц.",
+      "en": "Russian-language edition of the Qumran texts. 328 pages.",
+      "he": "מהדורה ברוסית של כתבי קומראן. 328 עמודים."
     },
-    "format": "EPUB",
-    "url": null
+    "format": "PDF",
+    "url": "The%20Qumran%20manuscripts%2C%20or%20Dead%20Sea%20Scrolls.pdf"
   },
   {
     "id": "audiobooks",
@@ -56,11 +56,11 @@
       "he": "Tanakh — יישום ל־macOS"
     },
     "description": {
-      "ru": "Приложение для чтения и изучения Священного Писания.",
-      "en": "An app for reading and studying Scripture.",
-      "he": "יישום לקריאה וללימוד כתבי הקודש."
+      "ru": "Версия 0.19.0. Универсальное приложение для Intel и Apple Silicon. Требуется macOS 26.0 или новее.",
+      "en": "Version 0.19.0. Universal app for Intel and Apple Silicon. Requires macOS 26.0 or later.",
+      "he": "גרסה 0.19.0. יישום אוניברסלי למחשבי Intel ו־Apple Silicon. נדרשת macOS 26.0 ומעלה."
     },
-    "format": "macOS",
+    "format": "macOS · ZIP",
     "url": null
   }
 ]
