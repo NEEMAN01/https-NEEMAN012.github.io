@@ -1,15 +1,15 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-04T09:39:34.385Z",
+  "generatedAt": "2026-12-04T20:47:33.213Z",
   "today": {
     "dateRu": "4 декабря 2026 г.",
     "dateEn": "4 December 2026",
     "dateHe": "4 בדצמבר 2026",
-    "hdateRu": "24 Кислева 5787",
-    "hdateEn": "24 Kislev 5787",
-    "hdateHe": "כ״ד בְּכִסְלֵו תשפ״ז",
+    "hdateRu": "25 Кислева 5787",
+    "hdateEn": "25 Kislev 5787",
+    "hdateHe": "כ״ה בְּכִסְלֵו תשפ״ז",
     "sunsetIso": "2026-12-04T14:38:00.000Z",
-    "afterSunset": false
+    "afterSunset": true
   },
   "parasha": {
     "dateRu": "5 декабря 2026 г.",
@@ -46,9 +46,9 @@
       "hdateRu": "25 Кислева 5787 – 2 Тевета 5787",
       "hdateEn": "25 Kislev 5787 – 2 Tevet 5787",
       "hdateHe": "25 כסלו 5787 – 2 טבת 5787",
-      "badgeRu": "Ближайший праздник",
-      "badgeEn": "Upcoming holiday",
-      "badgeHe": "החג הקרוב",
+      "badgeRu": "Текущий праздник",
+      "badgeEn": "Current holiday",
+      "badgeHe": "החג הנוכחי",
       "readings": [
         {
           "dateRu": "5 декабря 2026 г.",
@@ -217,5 +217,5 @@
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-04T09:39:34.411Z"
+  "snapshotUpdatedAt": "2026-12-04T20:47:33.227Z"
 }
