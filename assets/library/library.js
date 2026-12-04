@@ -26,10 +26,22 @@
     entry.append(format,translated("h3",item.title),translated("p",item.description));
     var url=validUrl(item.url);
     if(url){
-      var labels=item.category==="audio"?{ru:"Слушать на YouTube",en:"Listen on YouTube",he:"האזנה ב־YouTube"}:{ru:"Скачать",en:"Download",he:"הורדה"};
-      var a=translated("a",labels);a.className="btn btn-accent library-action";a.href=url.href;
-      if(item.category==="audio" || url.origin!==location.origin){a.target="_blank";a.rel="noopener noreferrer";}else{a.download="";}
-      entry.append(a);
+      var actions=document.createElement("div");actions.className="library-actions";
+      function addAction(labels, open) {
+        var a=translated("a",labels);a.className="btn btn-accent library-action";a.href=url.href;
+        if(open || url.origin!==location.origin){a.target="_blank";a.rel="noopener noreferrer";}else{a.download="";}
+        actions.append(a);
+      }
+      var formatName=String(item.format || "").toUpperCase();
+      if(item.category==="audio"){
+        addAction({ru:"Слушать на YouTube",en:"Listen on YouTube",he:"האזנה ב־YouTube"},true);
+      }else if(item.category==="books"){
+        if(formatName==="PDF")addAction({ru:"Читать PDF",en:"Read PDF",he:"קריאת PDF"},true);
+        addAction({ru:"Скачать "+formatName,en:"Download "+formatName,he:"הורדת "+formatName},false);
+      }else{
+        addAction({ru:"Скачать для macOS",en:"Download for macOS",he:"הורדה ל־macOS"},false);
+      }
+      entry.append(actions);
     }else{
       var p=translated("span",{ru:"Готовится к публикации",en:"Coming soon",he:"בקרוב"});p.className="library-pending";entry.append(p);
     }
