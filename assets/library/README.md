@@ -1,0 +1,3 @@
+# Library catalog
+
+All public materials are listed in catalog.json. Add one JSON object with a unique id, category (books/audio/software), title and description in ru/en/he, format, and url. Set url to null until the file or public link is verified and redistribution rights are confirmed. Relative URLs resolve from library.html (repository root). Store books under assets/library/books/ and installers under assets/library/software/ or use a verified GitHub release URL. For YouTube use a public playlist URL. No page or CSS changes are needed to add entries. Keep valid JSON. Verify download and language switching after publishing.

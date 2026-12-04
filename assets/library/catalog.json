@@ -1,0 +1,66 @@
+[
+  {
+    "id": "qumran-scrolls",
+    "category": "books",
+    "title": {
+      "ru": "Кумранские рукописи, или Свитки Мёртвого моря",
+      "en": "Qumran Manuscripts, or the Dead Sea Scrolls",
+      "he": "כתבי היד מקומראן, או מגילות מדבר יהודה"
+    },
+    "description": {
+      "ru": "Издание в формате PDF.",
+      "en": "PDF edition.",
+      "he": "מהדורה בפורמט PDF."
+    },
+    "format": "PDF",
+    "url": null
+  },
+  {
+    "id": "qumran-texts",
+    "category": "books",
+    "title": {
+      "ru": "Тексты Кумрана",
+      "en": "Texts of Qumran",
+      "he": "טקסטים מקומראן"
+    },
+    "description": {
+      "ru": "Электронная книга для совместимых приложений чтения.",
+      "en": "E-book for compatible reading apps.",
+      "he": "ספר דיגיטלי ליישומי קריאה תואמים."
+    },
+    "format": "EPUB",
+    "url": null
+  },
+  {
+    "id": "audiobooks",
+    "category": "audio",
+    "title": {
+      "ru": "Библиотека аудиокниг",
+      "en": "Audiobook library",
+      "he": "ספריית ספרי שמע"
+    },
+    "description": {
+      "ru": "Открытый список аудиокниг на YouTube.",
+      "en": "Public audiobook collection on YouTube.",
+      "he": "אוסף ספרי שמע ציבורי ב־YouTube."
+    },
+    "format": "YouTube",
+    "url": null
+  },
+  {
+    "id": "tanakh",
+    "category": "software",
+    "title": {
+      "ru": "Tanakh — приложение для macOS",
+      "en": "Tanakh — macOS app",
+      "he": "Tanakh — יישום ל־macOS"
+    },
+    "description": {
+      "ru": "Приложение для чтения и изучения Священного Писания.",
+      "en": "An app for reading and studying Scripture.",
+      "he": "יישום לקריאה וללימוד כתבי הקודש."
+    },
+    "format": "macOS",
+    "url": null
+  }
+]
