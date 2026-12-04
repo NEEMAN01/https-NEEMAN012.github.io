@@ -35,17 +35,17 @@
     "id": "audiobooks",
     "category": "audio",
     "title": {
-      "ru": "Библиотека аудиокниг",
-      "en": "Audiobook library",
-      "he": "ספריית ספרי שמע"
+      "ru": "Аудиобиблия — Синодальный перевод",
+      "en": "Audio Bible — Russian Synodal Translation",
+      "he": "תנ״ך והברית החדשה בשמע — התרגום הסינודלי לרוסית"
     },
     "description": {
-      "ru": "Открытый список аудиокниг на YouTube.",
-      "en": "Public audiobook collection on YouTube.",
-      "he": "אוסף ספרי שמע ציבורי ב־YouTube."
+      "ru": "Валерий Шушкевич. Аудиобиблия на русском языке, открытый плейлист YouTube.",
+      "en": "Read by Valery Shushkevich. Russian-language audio Bible, available as a public YouTube playlist.",
+      "he": "בקריינות ולרי שושקביץ׳. כתבי הקודש בשפה הרוסית, ברשימת השמעה ציבורית ב־YouTube."
     },
     "format": "YouTube",
-    "url": null
+    "url": "https://www.youtube.com/playlist?list=PL7cW8Ytx6qgZJNGmRXZqQXAu7swjYCIi8"
   },
   {
     "id": "tanakh",
