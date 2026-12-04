@@ -1,15 +1,15 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-03T17:16:37.942Z",
+  "generatedAt": "2026-12-04T09:39:34.385Z",
   "today": {
-    "dateRu": "3 декабря 2026 г.",
-    "dateEn": "3 December 2026",
-    "dateHe": "3 בדצמבר 2026",
+    "dateRu": "4 декабря 2026 г.",
+    "dateEn": "4 December 2026",
+    "dateHe": "4 בדצמבר 2026",
     "hdateRu": "24 Кислева 5787",
     "hdateEn": "24 Kislev 5787",
     "hdateHe": "כ״ד בְּכִסְלֵו תשפ״ז",
-    "sunsetIso": "2026-12-03T14:38:00.000Z",
-    "afterSunset": true
+    "sunsetIso": "2026-12-04T14:38:00.000Z",
+    "afterSunset": false
   },
   "parasha": {
     "dateRu": "5 декабря 2026 г.",
@@ -217,5 +217,5 @@
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-03T17:16:37.953Z"
+  "snapshotUpdatedAt": "2026-12-04T09:39:34.411Z"
 }
