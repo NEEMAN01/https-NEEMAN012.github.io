@@ -1,32 +1,32 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-05T20:27:02.432Z",
+  "generatedAt": "2026-12-06T02:19:01.096Z",
   "today": {
-    "dateRu": "5 декабря 2026 г.",
-    "dateEn": "5 December 2026",
-    "dateHe": "5 בדצמבר 2026",
+    "dateRu": "6 декабря 2026 г.",
+    "dateEn": "6 December 2026",
+    "dateHe": "6 בדצמבר 2026",
     "hdateRu": "26 Кислева 5787",
     "hdateEn": "26 Kislev 5787",
     "hdateHe": "כ״ו בְּכִסְלֵו תשפ״ז",
-    "sunsetIso": "2026-12-05T14:38:00.000Z",
-    "afterSunset": true
+    "sunsetIso": "2026-12-06T14:38:00.000Z",
+    "afterSunset": false
   },
   "parasha": {
-    "dateRu": "5 декабря 2026 г.",
-    "dateEn": "5 December 2026",
-    "dateHe": "5 בדצמבר 2026",
-    "hdateRu": "25 Кислева 5787",
-    "hdateEn": "25 Kislev 5787",
-    "hdateHe": "25 כסלו 5787",
-    "ru": "Vayeshev",
-    "en": "Vayeshev",
-    "he": "פרשת וישב",
-    "torahRu": "Берешит 37:1–40:23; Бемидбар 7:1–17",
-    "torahEn": "Genesis 37:1–40:23; Numbers 7:1–17",
-    "torahHe": "בראשית 37:1–40:23; במדבר 7:1–17",
-    "haftarahRu": "Захария 2:14–4:7 | Chanukah Day 1 (on Shabbat)",
-    "haftarahEn": "Zechariah 2:14–4:7 | Chanukah Day 1 (on Shabbat)",
-    "haftarahHe": "זכריה 2:14–4:7 | Chanukah Day 1 (on Shabbat)",
+    "dateRu": "12 декабря 2026 г.",
+    "dateEn": "12 December 2026",
+    "dateHe": "12 בדצמבר 2026",
+    "hdateRu": "2 Тевета 5787",
+    "hdateEn": "2 Tevet 5787",
+    "hdateHe": "2 טבת 5787",
+    "ru": "Miketz",
+    "en": "Miketz",
+    "he": "פרשת מקץ",
+    "torahRu": "Берешит 41:1–44:17; Бемидбар 7:54–8:4",
+    "torahEn": "Genesis 41:1–44:17; Numbers 7:54–8:4",
+    "torahHe": "בראשית 41:1–44:17; במדבר 7:54–8:4",
+    "haftarahRu": "Мелахим I 7:40–50 | Chanukah Day 8 (on Shabbat)",
+    "haftarahEn": "I Kings 7:40–50 | Chanukah Day 8 (on Shabbat)",
+    "haftarahHe": "מלכים א׳ 7:40–50 | Chanukah Day 8 (on Shabbat)",
     "noteRu": "Расписание чтения для Израиля. Данные обновляются автоматически по календарю Беэр-Шевы.",
     "noteEn": "Israel reading schedule. Data updates automatically using the Be'er Sheva calendar.",
     "noteHe": "סדר הקריאה בישראל. הנתונים מתעדכנים אוטומטית לפי לוח באר שבע."
@@ -217,5 +217,5 @@
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-05T20:27:02.443Z"
+  "snapshotUpdatedAt": "2026-12-06T02:19:01.111Z"
 }
