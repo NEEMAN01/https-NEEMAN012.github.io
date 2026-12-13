@@ -34,6 +34,8 @@ const PAGE_TITLES = {
     "en": "Holidays — Gallery",
     "he": "חגים — גלריה"
   },
+  "ministry-gallery.html": {"ru": "Служение", "en": "Ministry", "he": "שירות רוחני"},
+  "rehabilitation-gallery.html": {"ru": "Реабилитационный центр", "en": "Rehabilitation Center", "he": "מרכז שיקום"},
   "friends-gallery.html": {
     "ru": "Галерея наших друзей — Источники Надежды",
     "en": "Our Friends Gallery — Streams of Hope",

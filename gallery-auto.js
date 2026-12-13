@@ -4,6 +4,8 @@
   var manifest = window.GALLERY_MANIFEST || { categories: {} };
 
   var CATEGORY_LABELS = {
+    ministry: { ru: "Служение", en: "Ministry", he: "שירות רוחני" },
+    rehabilitation: { ru: "Реабилитационный центр", en: "Rehabilitation Center", he: "מרכז שיקום" },
     repatriants: { ru: "Репатрианты", en: "Repatriates", he: "עולים חדשים" },
     canteen: { ru: "Столовая", en: "Canteen", he: "בית תמחוי" },
     holocaust: { ru: "Пережившие Холокост", en: "Holocaust Survivors", he: "ניצולי השואה" },
@@ -111,7 +113,7 @@
     if (generic) title = title + " • " + categoryLabel;
 
     return {
-      title: title,
+      title: (item.title && item.title[lang]) || title,
       date: formatDate(date, lang)
     };
   }
