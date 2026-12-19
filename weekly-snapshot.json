@@ -1,32 +1,32 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-19T21:14:38.994Z",
+  "generatedAt": "2026-12-19T23:52:52.014Z",
   "today": {
-    "dateRu": "19 декабря 2026 г.",
-    "dateEn": "19 December 2026",
-    "dateHe": "19 בדצמבר 2026",
+    "dateRu": "20 декабря 2026 г.",
+    "dateEn": "20 December 2026",
+    "dateHe": "20 בדצמבר 2026",
     "hdateRu": "10 Тевета 5787",
     "hdateEn": "10 Tevet 5787",
     "hdateHe": "י׳ בְּטֵבֵת תשפ״ז",
-    "sunsetIso": "2026-12-19T14:41:00.000Z",
-    "afterSunset": true
+    "sunsetIso": "2026-12-20T14:42:00.000Z",
+    "afterSunset": false
   },
   "parasha": {
-    "dateRu": "19 декабря 2026 г.",
-    "dateEn": "19 December 2026",
-    "dateHe": "19 בדצמבר 2026",
-    "hdateRu": "9 Тевета 5787",
-    "hdateEn": "9 Tevet 5787",
-    "hdateHe": "9 טבת 5787",
-    "ru": "Vayigash",
-    "en": "Vayigash",
-    "he": "פרשת ויגש",
-    "torahRu": "Берешит 44:18–47:27",
-    "torahEn": "Genesis 44:18–47:27",
-    "torahHe": "בראשית 44:18–47:27",
-    "haftarahRu": "Иезекииль 37:15–28",
-    "haftarahEn": "Ezekiel 37:15–28",
-    "haftarahHe": "יחזקאל 37:15–28",
+    "dateRu": "26 декабря 2026 г.",
+    "dateEn": "26 December 2026",
+    "dateHe": "26 בדצמבר 2026",
+    "hdateRu": "16 Тевета 5787",
+    "hdateEn": "16 Tevet 5787",
+    "hdateHe": "16 טבת 5787",
+    "ru": "Vayechi",
+    "en": "Vayechi",
+    "he": "פרשת ויחי",
+    "torahRu": "Берешит 47:28–50:26",
+    "torahEn": "Genesis 47:28–50:26",
+    "torahHe": "בראשית 47:28–50:26",
+    "haftarahRu": "Мелахим I 2:1–12",
+    "haftarahEn": "I Kings 2:1–12",
+    "haftarahHe": "מלכים א׳ 2:1–12",
     "noteRu": "Расписание чтения для Израиля. Данные обновляются автоматически по календарю Беэр-Шевы.",
     "noteEn": "Israel reading schedule. Data updates automatically using the Be'er Sheva calendar.",
     "noteHe": "סדר הקריאה בישראל. הנתונים מתעדכנים אוטומטית לפי לוח באר שבע."
@@ -69,5 +69,5 @@
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-19T21:14:39.005Z"
+  "snapshotUpdatedAt": "2026-12-19T23:52:52.022Z"
 }
