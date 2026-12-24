@@ -1,15 +1,15 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-23T20:39:35.392Z",
+  "generatedAt": "2026-12-24T01:26:41.388Z",
   "today": {
-    "dateRu": "23 декабря 2026 г.",
-    "dateEn": "23 December 2026",
-    "dateHe": "23 בדצמבר 2026",
+    "dateRu": "24 декабря 2026 г.",
+    "dateEn": "24 December 2026",
+    "dateHe": "24 בדצמבר 2026",
     "hdateRu": "14 Тевета 5787",
     "hdateEn": "14 Tevet 5787",
     "hdateHe": "י״ד בְּטֵבֵת תשפ״ז",
-    "sunsetIso": "2026-12-23T14:43:00.000Z",
-    "afterSunset": true
+    "sunsetIso": "2026-12-24T14:44:00.000Z",
+    "afterSunset": false
   },
   "parasha": {
     "dateRu": "26 декабря 2026 г.",
@@ -75,13 +75,13 @@
       "en": "Pesach",
       "he": "פסח",
       "start": "2027-04-22",
-      "end": "2027-04-22",
-      "dateRu": "с вечера 21 апреля 2027 г. – 22 апреля 2027 г.",
-      "dateEn": "evening of 21 April 2027 – 22 April 2027",
-      "dateHe": "מערב 21 באפריל 2027 עד 22 באפריל 2027",
-      "hdateRu": "15 Нисана 5787",
-      "hdateEn": "15 Nisan 5787",
-      "hdateHe": "15 ניסן 5787",
+      "end": "2027-04-23",
+      "dateRu": "с вечера 21 апреля 2027 г. – 23 апреля 2027 г.",
+      "dateEn": "evening of 21 April 2027 – 23 April 2027",
+      "dateHe": "מערב 21 באפריל 2027 עד 23 באפריל 2027",
+      "hdateRu": "15 Нисана 5787 – 16 Нисана 5787",
+      "hdateEn": "15 Nisan 5787 – 16 Nisan 5787",
+      "hdateHe": "15 ניסן 5787 – 16 ניסן 5787",
       "badgeRu": "Следующий праздник",
       "badgeEn": "Next holiday",
       "badgeHe": "החג הבא",
@@ -101,9 +101,25 @@
           "haftarahRu": "Иегошуа 3:5–7, 5:2–6:1, 6:27",
           "haftarahEn": "Joshua 3:5–7, 5:2–6:1, 6:27",
           "haftarahHe": "יהושע 3:5–7, 5:2–6:1, 6:27"
+        },
+        {
+          "dateRu": "23 апреля 2027 г.",
+          "dateEn": "23 April 2027",
+          "dateHe": "23 באפריל 2027",
+          "hdateRu": "16 Нисана 5787",
+          "hdateEn": "16 Nisan 5787",
+          "hdateHe": "16 ניסן 5787",
+          "titleEn": "Pesach II (CH’’M)",
+          "titleHe": "פסח ב׳ (חוה״מ)",
+          "torahRu": "Ваикра 22:26–23:44; Бемидбар 28:19–25",
+          "torahEn": "Leviticus 22:26–23:44; Numbers 28:19–25",
+          "torahHe": "ויקרא 22:26–23:44; במדבר 28:19–25",
+          "haftarahRu": "",
+          "haftarahEn": "",
+          "haftarahHe": ""
         }
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-23T20:39:35.446Z"
+  "snapshotUpdatedAt": "2026-12-24T01:26:41.558Z"
 }
