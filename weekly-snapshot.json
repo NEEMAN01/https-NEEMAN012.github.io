@@ -1,15 +1,15 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-24T10:16:58.868Z",
+  "generatedAt": "2026-12-24T18:42:39.356Z",
   "today": {
     "dateRu": "24 декабря 2026 г.",
     "dateEn": "24 December 2026",
     "dateHe": "24 בדצמבר 2026",
-    "hdateRu": "14 Тевета 5787",
-    "hdateEn": "14 Tevet 5787",
-    "hdateHe": "י״ד בְּטֵבֵת תשפ״ז",
+    "hdateRu": "15 Тевета 5787",
+    "hdateEn": "15 Tevet 5787",
+    "hdateHe": "ט״ו בְּטֵבֵת תשפ״ז",
     "sunsetIso": "2026-12-24T14:44:00.000Z",
-    "afterSunset": false
+    "afterSunset": true
   },
   "parasha": {
     "dateRu": "26 декабря 2026 г.",
@@ -121,5 +121,5 @@
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-24T10:16:58.880Z"
+  "snapshotUpdatedAt": "2026-12-24T18:42:39.589Z"
 }
