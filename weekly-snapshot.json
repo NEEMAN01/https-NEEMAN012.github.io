@@ -1,15 +1,15 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-24T18:42:39.356Z",
+  "generatedAt": "2026-12-25T01:18:06.649Z",
   "today": {
-    "dateRu": "24 декабря 2026 г.",
-    "dateEn": "24 December 2026",
-    "dateHe": "24 בדצמבר 2026",
+    "dateRu": "25 декабря 2026 г.",
+    "dateEn": "25 December 2026",
+    "dateHe": "25 בדצמבר 2026",
     "hdateRu": "15 Тевета 5787",
     "hdateEn": "15 Tevet 5787",
     "hdateHe": "ט״ו בְּטֵבֵת תשפ״ז",
-    "sunsetIso": "2026-12-24T14:44:00.000Z",
-    "afterSunset": true
+    "sunsetIso": "2026-12-25T14:45:00.000Z",
+    "afterSunset": false
   },
   "parasha": {
     "dateRu": "26 декабря 2026 г.",
@@ -75,13 +75,13 @@
       "en": "Pesach",
       "he": "פסח",
       "start": "2027-04-22",
-      "end": "2027-04-23",
-      "dateRu": "с вечера 21 апреля 2027 г. – 23 апреля 2027 г.",
-      "dateEn": "evening of 21 April 2027 – 23 April 2027",
-      "dateHe": "מערב 21 באפריל 2027 עד 23 באפריל 2027",
-      "hdateRu": "15 Нисана 5787 – 16 Нисана 5787",
-      "hdateEn": "15 Nisan 5787 – 16 Nisan 5787",
-      "hdateHe": "15 ניסן 5787 – 16 ניסן 5787",
+      "end": "2027-04-24",
+      "dateRu": "с вечера 21 апреля 2027 г. – 24 апреля 2027 г.",
+      "dateEn": "evening of 21 April 2027 – 24 April 2027",
+      "dateHe": "מערב 21 באפריל 2027 עד 24 באפריל 2027",
+      "hdateRu": "15 Нисана 5787 – 17 Нисана 5787",
+      "hdateEn": "15 Nisan 5787 – 17 Nisan 5787",
+      "hdateHe": "15 ניסן 5787 – 17 ניסן 5787",
       "badgeRu": "Следующий праздник",
       "badgeEn": "Next holiday",
       "badgeHe": "החג הבא",
@@ -117,9 +117,25 @@
           "haftarahRu": "",
           "haftarahEn": "",
           "haftarahHe": ""
+        },
+        {
+          "dateRu": "24 апреля 2027 г.",
+          "dateEn": "24 April 2027",
+          "dateHe": "24 באפריל 2027",
+          "hdateRu": "17 Нисана 5787",
+          "hdateEn": "17 Nisan 5787",
+          "hdateHe": "17 ניסן 5787",
+          "titleEn": "Pesach III (CH’’M)",
+          "titleHe": "פסח ג׳ (חוה״מ)",
+          "torahRu": "Шмот 33:12–34:26; Бемидбар 28:19–25; Song of Songs 1:1–8:14",
+          "torahEn": "Exodus 33:12–34:26; Numbers 28:19–25; Song of Songs 1:1–8:14",
+          "torahHe": "שמות 33:12–34:26; במדבר 28:19–25; Song of Songs 1:1–8:14",
+          "haftarahRu": "Иезекииль 37:1–14",
+          "haftarahEn": "Ezekiel 37:1–14",
+          "haftarahHe": "יחזקאל 37:1–14"
         }
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-24T18:42:39.589Z"
+  "snapshotUpdatedAt": "2026-12-25T01:18:06.667Z"
 }
