@@ -47,6 +47,11 @@ const PAGE_TITLES = {
     "he": "מסרים ופרסומים — מקורות התקווה"
   },
   "appreciation.html": {
+    "ru": "Видеообращение пастыря — Источники Надежды",
+    "en": "Pastor’s Video Message — Streams of Hope",
+    "he": "דברי הפסטור בווידאו — מקורות התקווה"
+  },
+  "partners-appreciation.html": {
     "ru": "Слово благодарности — Источники Надежды",
     "en": "A Word of Appreciation — Streams of Hope",
     "he": "דברי תודה והערכה — מקורות התקווה"
