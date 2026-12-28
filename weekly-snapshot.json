@@ -1,15 +1,15 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2026-12-27T19:43:50.941Z",
+  "generatedAt": "2026-12-28T01:03:06.135Z",
   "today": {
-    "dateRu": "27 декабря 2026 г.",
-    "dateEn": "27 December 2026",
-    "dateHe": "27 בדצמבר 2026",
+    "dateRu": "28 декабря 2026 г.",
+    "dateEn": "28 December 2026",
+    "dateHe": "28 בדצמבר 2026",
     "hdateRu": "18 Тевета 5787",
     "hdateEn": "18 Tevet 5787",
     "hdateHe": "י״ח בְּטֵבֵת תשפ״ז",
-    "sunsetIso": "2026-12-27T14:46:00.000Z",
-    "afterSunset": true
+    "sunsetIso": "2026-12-28T14:46:00.000Z",
+    "afterSunset": false
   },
   "parasha": {
     "dateRu": "2 января 2027 г.",
@@ -75,13 +75,13 @@
       "en": "Pesach",
       "he": "פסח",
       "start": "2027-04-22",
-      "end": "2027-04-26",
-      "dateRu": "с вечера 21 апреля 2027 г. – 26 апреля 2027 г.",
-      "dateEn": "evening of 21 April 2027 – 26 April 2027",
-      "dateHe": "מערב 21 באפריל 2027 עד 26 באפריל 2027",
-      "hdateRu": "15 Нисана 5787 – 19 Нисана 5787",
-      "hdateEn": "15 Nisan 5787 – 19 Nisan 5787",
-      "hdateHe": "15 ניסן 5787 – 19 ניסן 5787",
+      "end": "2027-04-27",
+      "dateRu": "с вечера 21 апреля 2027 г. – 27 апреля 2027 г.",
+      "dateEn": "evening of 21 April 2027 – 27 April 2027",
+      "dateHe": "מערב 21 באפריל 2027 עד 27 באפריל 2027",
+      "hdateRu": "15 Нисана 5787 – 20 Нисана 5787",
+      "hdateEn": "15 Nisan 5787 – 20 Nisan 5787",
+      "hdateHe": "15 ניסן 5787 – 20 ניסן 5787",
       "badgeRu": "Следующий праздник",
       "badgeEn": "Next holiday",
       "badgeHe": "החג הבא",
@@ -165,9 +165,25 @@
           "haftarahRu": "",
           "haftarahEn": "",
           "haftarahHe": ""
+        },
+        {
+          "dateRu": "27 апреля 2027 г.",
+          "dateEn": "27 April 2027",
+          "dateHe": "27 באפריל 2027",
+          "hdateRu": "20 Нисана 5787",
+          "hdateEn": "20 Nisan 5787",
+          "hdateHe": "20 ניסן 5787",
+          "titleEn": "Pesach VI (CH’’M)",
+          "titleHe": "פסח ו׳ (חוה״מ)",
+          "torahRu": "Бемидбар 9:1–14, 28:19–25",
+          "torahEn": "Numbers 9:1–14, 28:19–25",
+          "torahHe": "במדבר 9:1–14, 28:19–25",
+          "haftarahRu": "",
+          "haftarahEn": "",
+          "haftarahHe": ""
         }
       ]
     }
   ],
-  "snapshotUpdatedAt": "2026-12-27T19:43:50.954Z"
+  "snapshotUpdatedAt": "2026-12-28T01:03:06.187Z"
 }
