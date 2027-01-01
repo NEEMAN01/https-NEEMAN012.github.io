@@ -1,15 +1,15 @@
 {
   "source": "local-snapshot",
-  "generatedAt": "2027-01-01T06:49:19.387Z",
+  "generatedAt": "2027-01-01T17:21:50.527Z",
   "today": {
     "dateRu": "1 января 2027 г.",
     "dateEn": "1 January 2027",
     "dateHe": "1 בינואר 2027",
-    "hdateRu": "22 Тевета 5787",
-    "hdateEn": "22 Tevet 5787",
-    "hdateHe": "כ״ב בְּטֵבֵת תשפ״ז",
+    "hdateRu": "23 Тевета 5787",
+    "hdateEn": "23 Tevet 5787",
+    "hdateHe": "כ״ג בְּטֵבֵת תשפ״ז",
     "sunsetIso": "2027-01-01T14:49:00.000Z",
-    "afterSunset": false
+    "afterSunset": true
   },
   "parasha": {
     "dateRu": "2 января 2027 г.",
@@ -201,5 +201,5 @@
       ]
     }
   ],
-  "snapshotUpdatedAt": "2027-01-01T06:49:19.512Z"
+  "snapshotUpdatedAt": "2027-01-01T17:21:50.541Z"
 }
